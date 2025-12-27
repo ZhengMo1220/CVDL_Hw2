@@ -1,0 +1,37 @@
+[project]
+name = "hw2-ne6141050-zhengmo-g-v1"
+version = "1.0.0"
+description = "University Homework 2: Faster R-CNN Object Detection and ResNet18 CIFAR-10 Classification"
+authors = [
+    {name = "Zhengmo", email = "ne6141050@example.edu"}
+]
+requires-python = ">=3.10,<3.11"
+dependencies = [
+    "torch>=2.5.1",
+    "torchvision>=0.20.1",
+    "pyqt5==5.15.11",
+    "matplotlib>=3.8.0",
+    "opencv-contrib-python==4.11.0.86",
+    "numpy>=1.24.0,<2.0",
+    "pillow>=10.0.0",
+    "torchsummary>=1.5.1",
+    "lxml>=4.9.0",
+    "tqdm>=4.65.0",
+]
+
+[tool.uv]
+required-environments = ["sys_platform == 'win32' and platform_machine == 'AMD64'"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[dependency-groups]
+dev = [
+    "pytest>=7.4.0",
+    "black>=23.0.0",
+]
+
+[tool.black]
+line-length = 100
+target-version = ['py310']
